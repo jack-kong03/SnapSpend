@@ -11,6 +11,7 @@ venv/
 .env
 token.json
 credentials.json
+client_secret*.json
 
 # Images and receipt content
 receipts/
